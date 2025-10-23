@@ -7,7 +7,6 @@
 
 A Miscraft to allow data pooling performance.
 
-![Example Screenshot](README%20Resources/Example.png)
 
 ## Features
 
@@ -29,9 +28,6 @@ A Miscraft to allow data pooling performance.
     - Optionally codesign Disk Images and macOS Installer Packages
     - Cache downloads to speed up build operations
   - Automatic retries for failed downloads!
-
-**Note:** Depending on what **Mist** downloads, you may require allowing **Full Disk Access** for **Mist** via [System Settings]
-
 
 ## Build Requirements
 
